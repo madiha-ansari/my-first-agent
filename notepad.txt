@@ -1,0 +1,38 @@
+uv init .
+uv venv
+ .venv\Scripts\activate
+ uv add python-dotenv
+ uv add openai-agents
+
+what is agents
+Agent ek aisa program hota hai jo apne environment se info leta hai, decision banata hai, aur kaam karta hai taake goal achieve ho.
+
+class kaisa banata ha 
+
+what is llm ?
+large languages model
+
+def of llm
+ik ai model ha jo human lang samj kar uska jawab data ha
+
+gemini chatgpt are called llm
+
+
+ai agents steps
+
+instal uv 
+create folder
+create virtual environment
+instal python env pkg
+create api key
+apply api key in .env file
+instal openai agents
+create your first agents
+connection with your llm
+execute and run the agents
+
+10 steps
+
+google studio ai 
+gemini
+openai agents sdk docum
